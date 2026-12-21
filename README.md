@@ -24,18 +24,20 @@ Questions? Please join our [Slack channel](https://resources.rudderstack.com/joi
 
 1. Add [Sprig](https://app.sprig.com/) as a destination in the [RudderStack dashboard](https://app.rudderstack.com/).
 
-2. Rudder-Sprig is available through [CocoaPods](https://cocoapods.org) and [Swift Package Manager (SPM)](https://www.swift.org/package-manager/). 
+2. Rudder-Sprig is available through [CocoaPods](https://cocoapods.org) and [Swift Package Manager (SPM)](https://www.swift.org/package-manager/).
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-Sprig is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
 
 ### CocoaPods
 Add the following line to your Podfile and followed by `pod install`:
 
 ```ruby
-pod 'Rudder-Sprig', '~> x.y.z'
+pod 'Rudder-Sprig'
 ```
 
 ### Swift Package Manager (SPM)
 
-You can also add the RudderStack iOS SDK via Swift Package Mangaer.
+You can also add the RudderStack iOS SDK via Swift Package Manager.
 
 * Go to **File** -> **Add Package**, as shown:
 
