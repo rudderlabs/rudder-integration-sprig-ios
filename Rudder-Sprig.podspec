@@ -1,6 +1,4 @@
-require 'json'
-
-package = JSON.parse(File.read(File.join(__dir__, 'package.json')))
+# NOTE: CocoaPods trunk is read-only. This is the last CocoaPods config for this pod (last published: 1.1.1). New releases ship via Swift Package Manager only.
 
 rudder_sdk_version = '~> 1.29'
 deployment_target = '15.0'
@@ -10,7 +8,7 @@ sprig_sdk_version = '~> 4.29'
 
 Pod::Spec.new do |s|
   s.name             = 'Rudder-Sprig'
-  s.version          = package['version']
+  s.version          = '1.1.1'
   s.summary          = 'Privacy and Security focused Segment-alternative. Sprig Native SDK integration support.'
 
   s.description      = <<-DESC
